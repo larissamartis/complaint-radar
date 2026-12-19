@@ -1,0 +1,13 @@
+{
+  "exported_at": "2026-12-19T16:06:54.761807+00:00",
+  "rows": {
+    "alerts": 229,
+    "weekly_volume": 180,
+    "top_series": 2510,
+    "pipeline_runs": 70,
+    "drift": 96,
+    "triage_summary": 138,
+    "triage_top": 9164,
+    "vintages": 1215
+  }
+}
